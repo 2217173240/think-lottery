@@ -1,9 +1,10 @@
 # think-lottery
 
-> Send `<think>` to an AI model. Collect its inner thoughts. Every call is a lottery ticket.
+> Send `<think>` to the DeepSeek V4 API with your own key. Collect its inner thoughts. Every call is a lottery ticket. BYOK.
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Prompt](https://img.shields.io/badge/type-prompt%20template-purple.svg)](#)
+[![Author](https://img.shields.io/badge/author-2217173240-lightgrey.svg)](https://github.com/2217173240)
 
 ---
 
@@ -101,3 +102,7 @@ MIT — the prompt template is free to use, modify, and redistribute.
 
 - [THINK-COLLECTOR.md](THINK-COLLECTOR.md) — Full project narrative and architecture
 - [DeepSeek API Docs](https://api-docs.deepseek.com/) — Thinking mode documentation
+
+---
+
+**Author:** [2217173240](https://github.com/2217173240)
